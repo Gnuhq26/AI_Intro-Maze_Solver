@@ -14,7 +14,7 @@ sc = pygame.display.set_mode(RESOLUTION)
 clock = pygame.time.Clock()  
 
 # Load logo image
-image = pygame.image.load("images/logo.png")
+image = pygame.image.load("../images/logo.png")
 image = pygame.transform.scale(image, (240, 200))
 
 # Create a grid of Cell objects, define the starting cell, destination cell and flags
